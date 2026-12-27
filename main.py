@@ -109,3 +109,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def popcount(value):
+    """Number of set bits in a non-negative integer mask."""
+    return bin(value).count("1")
+
+
+def mask_covers(mask, universe):
+    """True when mask covers every element of the universe mask."""
+    return mask & universe == universe
